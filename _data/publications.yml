@@ -1,5 +1,13 @@
 main:
 
+  - title: "Exact Autoregressive Sampling of Planar Ising Spin Glasses via the Kac–Ward Theory"
+    authors: <strong>Jing Liu</strong>, Tao Chen, Tianrui Che, Lei Wang, Youjin Deng, Pan Zhang
+    conference: "Commun. Theor. Phys. 79(1), 015602 (2027)"
+    pdf: https://doi.org/10.1088/1572-9494/aec09c
+    code: https://github.com/bnuliujing/pykacward
+    notes: "Editor’s Suggestion"
+    image: /assets/img/pykacward.jpg
+
   - title: "Universal Sampling of Spin Systems across Quenched Disorder"
     authors: <strong>Jing Liu</strong>, Yeyuan Wu, Ying Tang, Pan Zhang
     conference: arXiv:2609.11336 (2026)
@@ -12,13 +20,6 @@ main:
     pdf: https://doi.org/10.1103/96lr-z7tb
     code: https://github.com/Fermichen99/TNMCMC
     image: /assets/img/tnmcmc.jpg
-
-  # - title: "Exact autoregressive sampling of planar Ising spin glasses via the Kac–Ward theory"
-  #   authors: <strong>Jing Liu</strong>, Tao Chen, Tianrui Che, Lei Wang, Youjin Deng, Pan Zhang
-  #   conference: arXiv:2608.24382 (2026)
-  #   pdf: https://arxiv.org/abs/2608.24382
-  #   code: https://github.com/bnuliujing/pykacward
-  #   image: /assets/img/pykacward.jpg
 
   - title: "Efficient optimization of variational autoregressive networks with natural gradient"
     authors: "<strong>Jing Liu</strong>, Ying Tang, Pan Zhang"
