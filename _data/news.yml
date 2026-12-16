@@ -16,8 +16,8 @@ main:
     zh: '我们关于平面 Ising 自旋玻璃精确采样的论文已发表于 <a href="https://doi.org/10.1088/1572-9494/aec09c">Communications in Theoretical Physics</a>，并获选为编辑推荐（Editor’s Suggestion）。预印本可在 <a href="https://arxiv.org/abs/2608.24382">arXiv</a> 阅读，代码已在 <a href="https://github.com/bnuliujing/pykacward">GitHub</a> 开源。'
 
   - date: "2026-09"
-    en: 'Our paper on foundation variational autoregressive networks is now on <a href="https://arxiv.org/abs/2609.11336">arXiv:2609.11336</a>.'
-    zh: '我们关于foundation variational autoregressive networks的论文已上传至 <a href="https://arxiv.org/abs/2609.11336">arXiv:2609.11336</a>.'
+    en: 'Our paper on foundation variational autoregressive networks is now on <a href="https://arxiv.org/abs/2609.11336">arXiv:2609.11336</a>. See the <a href="https://theprimary.com/science/2026-12-15/disordered-magnets-amortized-neural-networks">coverage in Primary</a>.'
+    zh: '我们关于foundation variational autoregressive networks的论文已上传至 <a href="https://arxiv.org/abs/2609.11336">arXiv:2609.11336</a>。欢迎阅读 <a href="https://theprimary.com/science/2026-12-15/disordered-magnets-amortized-neural-networks">Primary 的报道</a>。'
 
   - date: "2026-09"
     en: 'Our paper on tensor-network Markov chain Monte Carlo is published in <a href="https://doi.org/10.1103/96lr-z7tb">Physical Review Letters</a>.'

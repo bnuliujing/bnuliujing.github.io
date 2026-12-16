@@ -12,6 +12,8 @@ main:
     authors: <strong>Jing Liu</strong>, Yeyuan Wu, Ying Tang, Pan Zhang
     conference: arXiv:2609.11336 (2026)
     pdf: https://arxiv.org/abs/2609.11336
+    others: >-
+      <a href="https://theprimary.com/science/2026-12-15/disordered-magnets-amortized-neural-networks" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener" style="font-size:12px;">Media Coverage</a>
     image: /assets/img/fvan.jpg
 
   - title: "Tensor-network Markov-chain Monte Carlo: Efficient sampling of three-dimensional spin glasses"
