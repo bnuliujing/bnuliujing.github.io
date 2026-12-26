@@ -36,7 +36,8 @@ This is an academic personal website for Jing Liu (刘晶), tenure-track assista
 bundle install
 
 # Serve locally at http://localhost:4000
-bundle exec jekyll serve
+# Incremental builds can miss changes to _data/news.yml.
+bundle exec jekyll serve --force_polling --livereload
 
 # Build site to _site directory
 bundle exec jekyll build
